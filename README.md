@@ -24,15 +24,15 @@ Modernizo sistemas financeiros críticos sem parar a operação. São mais de 2 
 
 | Projeto | O que faz | Tecnologias |
 | --- | --- | --- |
+| [**glex**](https://github.com/laysaalves/glex) *(em desenvolvimento)* | App de prática diária de inglês que uso no meu estudo: aulas de cerca de 30 minutos com leitura, escuta, escrita e flashcards com repetição espaçada (SM-2). Geração de apostilas e correção com Claude em fase de testes. | Java 21, Spring Boot, Claude API, React, TypeScript |
 | [**mcp-cloud-provider**](https://github.com/laysaalves/mcp-cloud-provider) | Cria infraestrutura na nuvem a partir de linguagem natural: o pedido vira Terraform e é aplicado automaticamente. | Java, Spring AI (MCP), Terraform, Docker, AWS |
 | [**medgrandma-ai**](https://github.com/laysaalves/medgrandma-ai) | Ajuda avós a identificar remédios pela foto da caixa. **3º lugar na Imersão IA Google Gemini + Alura (2024).** ![stars](https://img.shields.io/github/stars/laysaalves/medgrandma-ai?style=flat-square&label=stars) | React Native, TypeScript, Gemini API |
-| [**ideationhub-live**](https://github.com/laysaalves/ideationhub-live) | Analisa repositórios públicos e sugere ideias de projetos para portfólio. Feito em live coding. | Java 21, Spring Boot, WebClient, Gemini API, GitHub API |
 
 ### Outros projetos
 
 - **Corpore**: app que leva o cuidado de uma clínica de fisioterapia e Pilates para a casa do paciente, com exercícios do dia e acompanhamento de engajamento. React, TypeScript, Zustand e Zod.
 - [**Moqueca Quest**](https://github.com/laysaalves/codingjam-gdg-halloween) *(em desenvolvimento)*: plataforma de gamificação para o DevFest do GDG Aracaju. TypeScript.
-- [**eventcode-api**](https://github.com/laysaalves/eventcode-api): API REST para gerenciar eventos, organizada em camadas. Java 21, Spring Boot, MySQL, Docker e Swagger.
+- [**ideationhub-live**](https://github.com/laysaalves/ideationhub-live): analisa repositórios públicos e sugere ideias de projetos para portfólio. Feito em live coding. Java 21, Spring Boot, WebClient, Gemini API e GitHub API.
 
 ### Tecnologias
 

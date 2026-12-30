@@ -25,15 +25,15 @@ I modernize critical financial systems without stopping operations. I have 2.5+ 
 
 | Project | What it does | Tech |
 | --- | --- | --- |
+| [**glex**](https://github.com/laysaalves/glex) *(in development)* | Daily English practice app I use in my own studies: lessons of about 30 minutes with reading, listening, writing and spaced-repetition flashcards (SM-2). Lesson generation and feedback with Claude are being tested. | Java 21, Spring Boot, Claude API, React, TypeScript |
 | [**mcp-cloud-provider**](https://github.com/laysaalves/mcp-cloud-provider) | Creates cloud infrastructure from natural language: the request becomes Terraform and is applied automatically. | Java, Spring AI (MCP), Terraform, Docker, AWS |
 | [**medgrandma-ai**](https://github.com/laysaalves/medgrandma-ai) | Helps grandmothers identify their medicines from a photo of the box. **3rd place in the Google Gemini + Alura AI Immersion (2024).** ![stars](https://img.shields.io/github/stars/laysaalves/medgrandma-ai?style=flat-square&label=stars) | React Native, TypeScript, Gemini API |
-| [**ideationhub-live**](https://github.com/laysaalves/ideationhub-live) | Analyzes public repositories and suggests portfolio project ideas. Built in live coding sessions. | Java 21, Spring Boot, WebClient, Gemini API, GitHub API |
 
 ### Other projects
 
 - **Corpore**: app that extends a physiotherapy and Pilates clinic's care to patients' homes, with daily exercises and engagement tracking. React, TypeScript, Zustand and Zod.
 - [**Moqueca Quest**](https://github.com/laysaalves/codingjam-gdg-halloween) *(in development)*: gamification platform for GDG Aracaju's DevFest. TypeScript.
-- [**eventcode-api**](https://github.com/laysaalves/eventcode-api): REST API for managing events, with a layered structure. Java 21, Spring Boot, MySQL, Docker and Swagger.
+- [**ideationhub-live**](https://github.com/laysaalves/ideationhub-live): analyzes public repositories and suggests portfolio project ideas. Built in live coding sessions. Java 21, Spring Boot, WebClient, Gemini API and GitHub API.
 
 ### Tech stack
 
